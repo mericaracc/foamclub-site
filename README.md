@@ -1,3 +1,3 @@
-# WashRush
+# FoamClub
 
-Support and privacy pages for the WashRush iOS game, served with GitHub Pages.
+Support and privacy pages for the FoamClub iOS game, served with GitHub Pages.
